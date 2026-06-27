@@ -1,0 +1,18 @@
+[
+  {
+    "id": "abc-111",
+    "text": "Senior Data Scientist",
+    "categories": { "location": "Remote", "team": "Data", "commitment": "Full-time" },
+    "hostedUrl": "https://jobs.lever.co/netflix/abc-111",
+    "createdAt": 1781000000000,
+    "descriptionPlain": "Own experimentation and causal inference work."
+  },
+  {
+    "id": "abc-222",
+    "text": "Software Engineer, Backend",
+    "categories": { "location": "Los Angeles, CA", "team": "Platform" },
+    "hostedUrl": "https://jobs.lever.co/netflix/abc-222",
+    "createdAt": 1780000000000,
+    "descriptionPlain": "Build scalable backend systems."
+  }
+]

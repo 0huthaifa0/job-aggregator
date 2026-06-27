@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Secrets — NEVER commit these
+service_account.json
+*.sa.json
+.env
+
+# Local config overrides
+config.local.yaml

@@ -1,0 +1,25 @@
+{
+  "count": 2,
+  "results": [
+    {
+      "id": "5001",
+      "title": "Data Scientist",
+      "company": { "display_name": "Insight Co" },
+      "location": { "display_name": "New York, NY", "area": ["US", "New York"] },
+      "redirect_url": "https://www.adzuna.com/details/5001",
+      "created": "2026-06-18T14:00:00Z",
+      "salary_min": 120000,
+      "salary_max": 150000,
+      "description": "Analyze data and build predictive models for the team."
+    },
+    {
+      "id": "5002",
+      "title": "Remote Software Engineer",
+      "company": { "display_name": "WebScale" },
+      "location": { "display_name": "Remote", "area": ["US"] },
+      "redirect_url": "https://www.adzuna.com/details/5002",
+      "created": "2026-06-17T09:30:00Z",
+      "description": "Build backend services."
+    }
+  ]
+}

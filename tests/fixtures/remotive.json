@@ -1,0 +1,28 @@
+{
+  "0-legacy-message": "Remotive sample",
+  "job-count": 2,
+  "jobs": [
+    {
+      "id": 1001,
+      "url": "https://remotive.com/remote-jobs/data/data-scientist-1001",
+      "title": "Senior Data Scientist",
+      "company_name": "DataCorp",
+      "category": "Data Analysis",
+      "candidate_required_location": "USA",
+      "salary": "$130,000 - $160,000",
+      "publication_date": "2026-06-20T10:00:00",
+      "description": "<p>We are hiring a <b>data scientist</b> to build models.</p>"
+    },
+    {
+      "id": 1002,
+      "url": "https://remotive.com/remote-jobs/software-dev/ml-engineer-1002",
+      "title": "Machine Learning Engineer",
+      "company_name": "MLWorks",
+      "category": "Software Development",
+      "candidate_required_location": "Worldwide",
+      "salary": "",
+      "publication_date": "2026-06-19T08:30:00",
+      "description": "Build ML pipelines and deploy models to production."
+    }
+  ]
+}

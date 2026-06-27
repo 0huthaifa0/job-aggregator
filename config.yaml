@@ -1,0 +1,55 @@
+# Job Aggregator configuration
+# Edit the search terms, locations, target companies, and toggle sources on/off.
+
+search_terms:
+  - "data scientist"
+  - "data analyst"
+  - "machine learning engineer"
+  - "software engineer"
+  - "data engineer"
+
+# Locations passed to sources that support location filtering.
+# Use "remote" plus any geographies you care about.
+locations:
+  - "remote"
+  - "United States"
+
+# Maximum results to request per search term (per source, where applicable).
+results_per_term: 50
+
+sources:
+  remotive:
+    enabled: true
+  remoteok:
+    enabled: true
+  adzuna:
+    enabled: true
+    # Free keys from https://developer.adzuna.com/ — provided via env vars
+    # ADZUNA_APP_ID and ADZUNA_APP_KEY (see README).
+    country: "us"
+  greenhouse:
+    enabled: true
+    # Company board tokens, e.g. the slug in boards.greenhouse.io/<token>
+    companies:
+      - "stripe"
+      - "databricks"
+      - "airbnb"
+  lever:
+    enabled: true
+    # Company slugs, e.g. jobs.lever.co/<slug>
+    companies:
+      - "netflix"
+      - "palantir"
+  linkedin:
+    enabled: true   # best-effort scraper — may break
+  indeed:
+    enabled: true   # best-effort scraper — may break
+  wellfound:
+    enabled: true   # best-effort scraper — may break
+  ycombinator:
+    enabled: true   # best-effort scraper — may break
+
+sheet:
+  # The spreadsheet ID is read from this env var (set as a GitHub secret).
+  id_env: "SHEET_ID"
+  worksheet: "Jobs"

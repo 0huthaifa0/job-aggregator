@@ -1,0 +1,31 @@
+[
+  {
+    "legal": "Remote OK API legal notice — first element is metadata, not a job."
+  },
+  {
+    "id": "98001",
+    "slug": "data-scientist",
+    "company": "RemoteData",
+    "position": "Data Scientist",
+    "location": "Worldwide",
+    "tags": ["data science", "python"],
+    "date": "2026-06-21T12:00:00+00:00",
+    "url": "https://remoteok.com/remote-jobs/98001-data-scientist-remotedata",
+    "description": "Looking for a <strong>data scientist</strong>.",
+    "salary_min": 100000,
+    "salary_max": 140000
+  },
+  {
+    "id": "98002",
+    "slug": "ml-engineer",
+    "company": "AIShop",
+    "position": "ML Engineer",
+    "location": "",
+    "tags": ["machine learning"],
+    "date": "2026-06-22T09:00:00+00:00",
+    "url": "https://remoteok.com/remote-jobs/98002-ml-engineer-aishop",
+    "description": "Deploy ML models.",
+    "salary_min": 0,
+    "salary_max": 0
+  }
+]
